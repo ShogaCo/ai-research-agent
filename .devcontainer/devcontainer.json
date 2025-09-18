@@ -1,0 +1,13 @@
+{
+  "name": "AI Research Agent",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "settings": {},
+  "extensions": [
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ],
+  "postCreateCommand": "pip install --user crewai crewai_tools langchain langchain-openai langchain-google-genai turso-client tavily-python python-dotenv"
+}

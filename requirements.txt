@@ -1,0 +1,8 @@
+crewai
+crewai_tools
+langchain
+langchain-openai
+langchain-google-genai
+libsql
+tavily-python
+python-dotenv
